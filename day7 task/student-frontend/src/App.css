@@ -1,0 +1,258 @@
+
+/* GLOBAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f5fc;
+  color: #333;
+}
+
+/* MAIN APP */
+
+.app {
+  min-height: 100vh;
+  padding: 30px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+/* HEADINGS */
+
+h1 {
+  text-align: center;
+  color: #3949ab;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #3949ab;
+  margin-bottom: 20px;
+}
+
+/* FORM AND STUDENT SECTION */
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.form-section,
+.users-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* FORM */
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3949ab;
+}
+
+/* BUTTONS */
+
+button {
+  border: none;
+  padding: 11px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  margin-top: 15px;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* FORM BUTTON */
+
+form button[type="submit"] {
+  background: #3949ab;
+}
+
+/* CANCEL EDIT BUTTON */
+
+form button[type="button"] {
+  background: #777;
+}
+
+/* LOCAL STORAGE */
+
+hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.local-data {
+  background: #f2f5fc;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.local-data h3 {
+  color: #3949ab;
+  margin-bottom: 12px;
+}
+
+.local-data p {
+  margin: 8px 0;
+}
+
+/* STUDENT LIST */
+
+.users-section h2 {
+  text-align: center;
+}
+
+.users-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* STUDENT CARD */
+
+.user-card {
+  background: #f9faff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #e0e4f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.user-card:hover {
+  transform: translateY(-4px);
+}
+
+/* PROFILE IMAGE */
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #c5cae9;
+  margin-bottom: 12px;
+}
+
+/* STUDENT DETAILS */
+
+.user-card h3 {
+  color: #3949ab;
+  margin-bottom: 12px;
+}
+
+.user-card p {
+  margin: 8px 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* EDIT BUTTON */
+
+.edit-btn {
+  background: #2196f3;
+  width: 45%;
+  margin-right: 5px;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+  background: #e53935;
+  width: 45%;
+}
+
+/* NO STUDENTS */
+
+.users-section > p {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .container {
+    grid-template-columns: 1fr;
+    width: 92%;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .app {
+    padding: 20px 0;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  .form-section,
+  .users-section {
+    padding: 18px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 45%;
+  }
+
+}
